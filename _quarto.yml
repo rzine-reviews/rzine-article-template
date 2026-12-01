@@ -7,7 +7,7 @@ project:
 title: Rzine
 subtitle: "Articles méthodologiques mis en application avec R"
 date: today
-# date-modified: last-modified
+date-modified: last-modified
 # test
 author:
   - name: "Auteur·rice 1"
