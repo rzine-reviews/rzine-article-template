@@ -17,7 +17,13 @@ Ou vous pouvez tout simplement utiliser la ligne de commande suivante :
 quarto use template rzine-reviews/rzine-article-template/
 ```
 
+Répondez positivement aux différentes questions et indiquez le nom du répertoire a créer sur votre machine.
+
+![](figures/template.png)
+
+
 Cela installe l'extension et créé un répertoire contenant un fichier `index.qmd` (code source de l'article) et des fichiers et répertoires associés.
+
 
 
 ### b. Appliquer le modèle à un Quarto existant
