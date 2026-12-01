@@ -21,8 +21,7 @@ Répondez positivement aux différentes questions et indiquez le nom du réperto
 
 ![](figures/template.png)
 
-
-Cela installe l'extension et créé un répertoire contenant un fichier `index.qmd` (code source de l'article) et des fichiers et répertoires associés.
+Cela créé un répertoire contenant un fichier `index.qmd` (code source de l'article) et les fichiers (et répertoires) associés.
 
 
 
