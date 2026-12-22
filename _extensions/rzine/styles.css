@@ -3,7 +3,6 @@
 .rzine-review{
   font-size:90%;
   margin-top:30px;
-
 }
 
 .quarto-title-banner .title{
@@ -18,6 +17,17 @@
   color:#8192a3;
 }
 
+a, h1, h2, h3, h4, h5, h6 {
+  color: #4178BC;
+}
+
+figcaption {
+  font-style: italic;
+  font-size: 0.85em;
+}
+
+
+
 .quarto-banner-title-block p{
 text-align: justify;
 
@@ -27,14 +37,74 @@ text-align: justify;
 text-align: justify;
 }
 
+
+
 .quarto-title-meta-author {
   display: block;
 }
 
-a{color:#4178BC;}
-h1{color:#4178BC;}
-h2{color:#4178BC;}
-h3{color:#4178BC;}
-h4{color:#4178BC;}
-h5{color:#4178BC;}
-h6{color:#4178BC;}
+
+.rzine-header {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.rzine-logo {
+  flex: 0 0 155px;
+}
+
+.rzine-logo img {
+  display: block;
+  width: 150px;
+  height: auto;
+}
+
+.rzine-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.rzine-content .title {
+  margin-top: 0;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .rzine-header {
+    gap: 15px;
+  }
+
+  .rzine-logo {
+    flex-basis: 110px;
+  }
+
+  .rzine-logo img {
+    width: 110px;
+  }
+}
+
+/* Keywords sur toute la largeur du body */
+.keywords-full-width {
+  width: 100%;
+  max-width: 100%;
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+  display: block;
+}
+
+.keywords-title {
+  font-weight: bold;
+  margin-bottom: 0.4rem;
+}
+
+.keywords-content {
+  width: 100%;
+  text-align: justify;
+  line-height: 1.6;
+}
+
+.red{
+  color: red;
+}

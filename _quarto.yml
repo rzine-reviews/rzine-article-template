@@ -4,7 +4,7 @@ project:
     - index.qmd
 
 
-title: Rzine
+title: Revue Rzine
 subtitle: "Articles méthodologiques mis en application avec R"
 date: today
 date-modified: last-modified

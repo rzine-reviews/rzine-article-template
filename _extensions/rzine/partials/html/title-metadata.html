@@ -51,22 +51,13 @@ $endif$
   
   $if(date-modified)$
   <div>
-    <div class="quarto-title-meta-heading">$labels.modified$</div>
+    <div class="quarto-title-meta-heading">Denirère mise à jour</div>
     <div class="quarto-title-meta-contents">
       <p class="date-modified">$date-modified$</p>
     </div>
   </div>
   $endif$
 
-  $if(keywords)$
-  <div>
-    <div class="quarto-title-meta-heading">Keywords</div>
-    <div class="quarto-title-meta-contents">
-      <p class="date">$for(keywords)$$keywords$$sep$, $endfor$</p>
-    </div>
-  </div>
-  $endif$
-  
   $if(doi)$
   <div>
     <div class="quarto-title-meta-heading">$labels.doi$</div>
@@ -77,7 +68,22 @@ $endif$
     </div>
   </div>
   $endif$
+  
 
+
+  
+</div>
+
+<div><br/></div>
+              
+$if(keywords)$
+<div class="abstract">
+  <div class="abstract-title">Keywords</div>
+  <div class="keywords-content">
+    $for(keywords)$$keywords$$sep$, $endfor$
+  </div>
+</div>
+$endif$
 
 <!--  
     <div>
@@ -96,10 +102,6 @@ $endif$
   </div>
   
 -->
-  
-  
-
-</div>
 
 <div><br/></div>
 
