@@ -6,20 +6,7 @@ h1, h2, h3, h4, h5, h6,
   font-family: 'Montserrat', sans-serif;
 }
 
-.quarto-title-banner .title {
-  margin-top:5px;
-  font-weight: 700;
-}
 
-.rzine-review{
-  font-size:90%;
-  margin-top:30px;
-}
-
-
-.quarto-title-banner .subtitle{
-   font-size:120%;
-}
 
 .quarto-title-banner a{
   color:#8192a3;
@@ -51,16 +38,15 @@ text-align: justify;
   display: block;
 }
 
-
 .rzine-header {
   display: flex;
   flex-direction: row;
   align-items: flex-start;
-  gap: 25px;
+  gap: 35px;
 }
 
 .rzine-logo {
-  flex: 0 0 clamp(64px, 10vw, 135px);
+  flex: 0 0 clamp(80px, 13vw, 170px);
   align-self: center;
 }
 
@@ -71,12 +57,18 @@ text-align: justify;
 }
 
 .rzine-content {
+  margin-top:10px;
   flex: 1;
   min-width: 0;
 }
 
 .rzine-content .title {
   margin-top: 0;
+}
+
+.rzine-review{
+  font-size:90%;
+  margin-top:30px;
 }
 
 /* Mobile */
