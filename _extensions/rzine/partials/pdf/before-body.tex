@@ -1,6 +1,5 @@
 \definecolor{rzine-blue}{HTML}{0C3762}
 \definecolor{title-blue}{HTML}{C4D6EE}
-\definecolor{title-grey}{HTML}{708090}
 \definecolor{rzine-link}{HTML}{8192A3}
 
 \newsavebox{\rzinebox}
@@ -24,7 +23,7 @@ $if(description)$
     {\fontsize{12}{17}\selectfont $description$\par}
 $endif$
   \end{minipage}}
-% logo : suit la hauteur du texte, entre 2,5 et 3,5 cm
+
 \setlength{\rzinelogo}{\dimexpr\ht\rzinebox+\dp\rzinebox\relax}
 \ifdim\rzinelogo<3.5cm \setlength{\rzinelogo}{3.5cm}\fi
 \ifdim\rzinelogo>4.5cm \setlength{\rzinelogo}{4.5cm}\fi
@@ -48,14 +47,12 @@ $endif$
 \definecolor{rzine-heading}{HTML}{4178BC}
 
 
-\definecolor{rzine-link}{HTML}{4178BC}
-
 \hypersetup{
   colorlinks=true,
-  linkcolor=rzine-link,
-  urlcolor=rzine-link,
-  citecolor=rzine-link,
-  filecolor=rzine-link
+  linkcolor=rzine-heading,
+  urlcolor=rzine-heading,
+  citecolor=rzine-heading,
+  filecolor=rzine-heading
 }
 
 \makeatletter
@@ -151,4 +148,7 @@ $if(draft)$
 $else$
 \DraftwatermarkOptions{stamp=false}
 $endif$
+
+
+
 
