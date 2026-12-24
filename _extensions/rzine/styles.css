@@ -1,4 +1,14 @@
-/* TODO: Use css to format the HTML output */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+body,
+h1, h2, h3, h4, h5, h6,
+.quarto-title-banner .title {
+  font-family: 'Montserrat', sans-serif;
+}
+
+.quarto-title-banner .title {
+  font-weight: 700;
+}
 
 .rzine-review{
   font-size:90%;
@@ -85,19 +95,7 @@ text-align: justify;
   }
 }
 
-/* Keywords sur toute la largeur du body */
-.keywords-full-width {
-  width: 100%;
-  max-width: 100%;
-  margin-top: 1.5rem;
-  margin-bottom: 1.5rem;
-  display: block;
-}
 
-.keywords-title {
-  font-weight: bold;
-  margin-bottom: 0.4rem;
-}
 
 .keywords-content {
   width: 100%;
@@ -105,6 +103,14 @@ text-align: justify;
   line-height: 1.6;
 }
 
-.red{
-  color: red;
+
+
+
+.quarto-title-author-orcid::after {
+  content: "";
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+  background: url("data:image/png;base64,COLLER_ICI") no-repeat center / contain;
 }

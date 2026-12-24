@@ -35,6 +35,9 @@ vignettes/*.pdf
 .Renviron
 .git
 
+# Fichier log
+.before-body.log
+
 
 /.quarto/
 

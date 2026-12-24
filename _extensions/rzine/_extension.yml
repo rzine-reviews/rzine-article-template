@@ -24,6 +24,9 @@ contributes:
         type: article-journal
         container-title: Rzine
         issn: 2743-8791
+      language:
+        title-block-modified: "Mis à jour le"
+        title-block-keywords: "Mots-clés"
 
     pdf:
       papersize: a4
@@ -60,14 +63,13 @@ contributes:
       hover-footnotes: true
       fig-format: svg
       code-summary: "Cacher/Montrer le code"
-      code-fold: false
       link-external-newwindow: true
       crossref:
         sec-prefix: Section
         eq-prefix: Equation
         fig-prefix: Figure
         tbl-prefix: Table
-        html-math-method: katex
+      html-math-method: katex
     
     
 

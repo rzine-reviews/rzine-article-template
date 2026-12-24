@@ -9,7 +9,7 @@ Les normes éditoriales des articles méthodologiques Rzines sont consultables [
 
 ## Template Quarto
 
-Un modèle de mise Quarto[^1] est [mis à disposition sur GitHub](https://github.com/rzine-reviews/rzine-article-template).
+Un modèle de mise en page Quarto[^1] est [mis à disposition sur GitHub](https://github.com/rzine-reviews/rzine-article-template).
 
 Pour le récupérer en ligne de commande :
 
@@ -18,13 +18,13 @@ Pour le récupérer en ligne de commande :
 quarto use template rzine-reviews/rzine-article-template
 ```
 
-Cela créé un répertoire sur votre machine contenant un fichier Quarto `index.qmd`, prêt à être complété.
+Cela crée un répertoire sur votre machine contenant un fichier Quarto `index.qmd`, prêt à être complété.
 
 [^1]: [https://quarto.org](https://quarto.org)
 
 ## Métadonnées
 
-Il n'y a pas d'en-tête (YAML) dans le fichier source de l'article (`index.qmd`). Les métadonnées générales de l'article sont à complétées dans le fichier `_quarto.yml` situé à la racine du répertoire. Renseignez-y le titre, sous-titre, auteur, affiliations, résumé, mots-clefs... 
+Il n'y a pas d'en-tête (YAML) dans le fichier source de l'article (`index.qmd`). Les métadonnées générales de l'article sont à compléter dans le fichier `_quarto.yml` situé à la racine du répertoire. Renseignez-y le titre, sous-titre, auteur, affiliations, résumé, mots-clefs... 
 
 
 ## Documentation
@@ -115,7 +115,7 @@ Tout·e lecteur·ice doit être en mesure de reproduire la démonstration de l�
 L’intégralité des données utilisées doivent obligatoirement être :
 
 * Correctement présentées dans l’article
-* Libre d’utilisation et de diffusion
+* Libres d’utilisation et de diffusion
 * Mises à disposition des lecteur·rice·s, même si ces données sont déjà en libre accès
 * Décrites par des métadonnées (`readme.txt`)
 * Respectueuses du règlement général sur la protection des données
@@ -128,7 +128,7 @@ L’intégralité des données utilisées doivent obligatoirement être :
 
 Une bibliographie est attendue (`references.bib`). Elle sert à positionner votre contribution dans le champ thématique et/ou disciplinaire. 
 
-Pour appeler une référence dans le corps du document, utilisez le symbol `@`. Par exemple : @CameronTrivedi2013
+Pour appeler une référence dans le corps du document, utilisez le symbole `@`. Par exemple : @CameronTrivedi2013
 
 La liste de références bibliographiques citées sera automatiquement ajoutée en fin de document :
 
