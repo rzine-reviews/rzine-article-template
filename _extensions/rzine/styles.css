@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap');
 
 body,
 h1, h2, h3, h4, h5, h6,
@@ -62,12 +62,13 @@ text-align: justify;
 }
 
 .rzine-logo {
-  flex: 0 0 155px;
+  flex: 0 0 clamp(64px, 10vw, 135px);
+  align-self: center;
 }
 
 .rzine-logo img {
   display: block;
-  width: 150px;
+  width: 100%;
   height: auto;
 }
 
@@ -85,32 +86,22 @@ text-align: justify;
   .rzine-header {
     gap: 15px;
   }
-
-  .rzine-logo {
-    flex-basis: 110px;
-  }
-
-  .rzine-logo img {
-    width: 110px;
-  }
 }
 
-
-
-.keywords-content {
-  width: 100%;
+main.content p,
+main.content li {
   text-align: justify;
-  line-height: 1.6;
 }
 
+#title-block-header .abstract p {
+  font-size: 1rem;
+}
 
+#title-block-header h1.title {
+  font-size: 1.7rem;
+  font-weight: 600;
+}
 
-
-.quarto-title-author-orcid::after {
-  content: "";
-  display: inline-block;
-  width: 16px;
-  height: 16px;
-  vertical-align: middle;
-  background: url("data:image/png;base64,COLLER_ICI") no-repeat center / contain;
+#title-block-header .subtitle {
+  font-size: 1.05rem;
 }

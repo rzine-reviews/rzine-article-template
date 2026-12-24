@@ -4,16 +4,19 @@
 \definecolor{rzine-link}{HTML}{8192A3}
 
 \newsavebox{\rzinebox}
+\newsavebox{\rzinelogobox}
 \newlength{\rzineband}
+\newlength{\rzinelogo}
+% texte : largeur de la page moins la place maximale du logo
 \sbox{\rzinebox}{%
-  \begin{minipage}[t]{14.4cm}
+  \begin{minipage}{\dimexpr\paperwidth-5.6cm\relax}
     \sffamily\raggedright\color{title-blue}
-    {\fontsize{24}{29}\selectfont\bfseries $title$\par}
+       {\fontsize{20}{25}\selectfont\fontseries{sb}\selectfont $title$\par}
 $if(subtitle)$
     \vspace{6pt}
-    {\fontsize{14.4}{19}\selectfont $subtitle$\par}
+        {\fontsize{12}{16}\selectfont $subtitle$\par}
 $endif$
-    \vspace{22pt}
+    \vspace{18pt}
     {\fontsize{11}{16}\selectfont\color{rzine-link}%
      \raisebox{-1pt}{\includegraphics[height=11pt]{cc-by}}\ ISSN 2743-8791 - Rzine.fr - Revue de méthodes pour les SHS\par}
 $if(description)$
@@ -21,54 +24,62 @@ $if(description)$
     {\fontsize{12}{17}\selectfont $description$\par}
 $endif$
   \end{minipage}}
-% hauteur : texte ou logo (4 cm), plus les marges
-\setlength{\rzineband}{\dimexpr\dp\rzinebox+\ht\rzinebox\relax}
-\ifdim\rzineband<4cm \setlength{\rzineband}{4cm}\fi
+% logo : suit la hauteur du texte, entre 2,5 et 3,5 cm
+\setlength{\rzinelogo}{\dimexpr\ht\rzinebox+\dp\rzinebox\relax}
+\ifdim\rzinelogo<3.5cm \setlength{\rzinelogo}{3.5cm}\fi
+\ifdim\rzinelogo>4.5cm \setlength{\rzinelogo}{4.5cm}\fi
+\sbox{\rzinelogobox}{\includegraphics[width=4.5cm,height=\rzinelogo,keepaspectratio]{logo}}
+% bandeau : le plus haut des deux, plus les marges
+\setlength{\rzineband}{\dimexpr\ht\rzinebox+\dp\rzinebox\relax}
+\ifdim\rzineband<\rzinelogo \setlength{\rzineband}{\rzinelogo}\fi
 \addtolength{\rzineband}{1.6cm}
 
 \begin{tikzpicture}[remember picture,overlay]
 \fill[rzine-blue] (current page.north west) rectangle
   ([yshift=-\rzineband]current page.north east);
-\node[anchor=north west, inner sep=0pt, xshift=.8cm, yshift=-.8cm]
-  at (current page.north west) {\includegraphics[width=4cm]{logo}};
-\node[anchor=north west, inner sep=0pt, xshift=5.5cm, yshift=-.9cm]
-  at (current page.north west) {\usebox{\rzinebox}};
+\node[anchor=west, inner sep=0pt, xshift=.8cm, yshift=-.5\rzineband]
+  (rzlogo) at (current page.north west) {\usebox{\rzinelogobox}};
+\node[anchor=west, inner sep=0pt, xshift=.6cm]
+  at (rzlogo.east) {\usebox{\rzinebox}};
 \end{tikzpicture}
 
 \vspace*{\dimexpr\rzineband-2.2cm\relax}
 
-\begin{center}
-    $for(by-author)$
-      $if(by-author.name.literal)$$by-author.name.literal$$endif$$if(it.orcid)$~\orcidlink{$it.orcid$}$endif$$if(it.attributes.corresponding)$\footnote{Auteur·rice correspondant·e$if(it.email)$ : \href{mailto:$it.email$}{$it.email$}$endif$}$endif$\quad
-      $for(by-author.affiliations)$
-       $if(it.department)$$it.department$$if(it.name)$, $endif$$endif$$if(it.name)$$it.name$$endif$$if(it.department)$\\$elseif(it.name)$\\$endif$
-       $endfor$
-    $endfor$
+\definecolor{rzine-heading}{HTML}{4178BC}
+\providecommand{\metahead}[1]{{\fontsize{9}{13}\selectfont\color{black!65}\MakeUppercase{#1}\par}}
+\providecommand{\metacol}[1]{\begin{minipage}[t]{.48\textwidth}\raggedright #1\end{minipage}}
 
-  \bigskip
-  
-$if(date)$
-$labels.published$ : $date$
-
+{\sffamily\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}%
+$if(by-affiliation)$
+\metacol{\metahead{$labels.authors$}}\hfill\metacol{\metahead{$labels.affiliations$}}\par
+$else$
+\metahead{$labels.authors$}
 $endif$
-$if(date-modified)$
-$labels.modified$ : $date-modified$
-$endif$
-
-\end{center}
-      
+$for(by-author)$
+\smallskip
+\metacol{$if(by-author.url)$\href{$by-author.url$}{\color{rzine-heading}$by-author.name.literal$}$else$$by-author.name.literal$$endif$$if(by-author.orcid)$~\orcidlink{$by-author.orcid$}$endif$$if(by-author.attributes.corresponding)$$if(by-author.email)$\par{\footnotesize Auteur·rice correspondant·e : \href{mailto:$by-author.email$}{$by-author.email$}}$endif$$endif$}\hfill
+\metacol{$for(by-author.affiliations)$$if(it.url)$\href{$it.url$}{\color{rzine-heading}$it.name$}$else$$it.name$$endif$$sep$\par $endfor$}\par
+$endfor$
+\medskip
+\metacol{$if(date)$\metahead{$labels.published$}$date$$endif$}\hfill
+\metacol{$if(date-modified)$\metahead{$labels.modified$}$date-modified$$endif$}\par
+$if(doi)$
 \bigskip
-$if(abstract)$
-\begin{abstract}
-$abstract$
-\end{abstract}
+\metahead{$labels.doi$}
+\href{https://doi.org/$doi$}{\color{rzine-heading}$doi$}\par
 $endif$
-
 $if(keywords)$
-\noindent%
-{\it $labels.keywords$ :} $for(keywords)$$it$$sep$, $endfor$
-\vfill
+\bigskip
+{\bfseries $labels.keywords$\par}\smallskip
+$for(keywords)$$it$$sep$, $endfor$\par
 $endif$
+$if(abstract)$
+\bigskip
+{\bfseries $labels.abstract$\par}\smallskip
+$abstract$\par
+$endif$
+\bigskip
+}
 
 
 

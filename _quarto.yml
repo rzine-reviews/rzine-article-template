@@ -27,7 +27,13 @@ keywords: [Rzine, template, Quarto, method, R, reproductibility]
 abstract: |
      Modéle de mise en page Quarto pour la revue Rzine, qui permet de publier sur des méthodes de SHS, mises en application avec R. Plus d'informations sur [https://rzine.fr](https://rzine.fr).
 
-draft: true # set to false once the build is running
+bibliography: references.bib 
+
+
+##############################
+## Ne pas modifier ci-dessous
+
+draft: true 
 published: false 
 doi: "10.xxxx/xxx-xxx"
 
@@ -43,6 +49,7 @@ repo: "template"
 format:
   rzine-html: default
   rzine-pdf: default
+   
 
 
 

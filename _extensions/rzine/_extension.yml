@@ -11,7 +11,6 @@ contributes:
       toc-title: Table des matières
       code-copy: true
       code-block-bg: "#F1F3F5"
-      bibliography: references.bib  
       csl: universite-de-montreal-apa.csl
       license: "CC BY-SA"
       css: styles.css
@@ -34,11 +33,6 @@ contributes:
         - a4paper
         - textheight=24cm
         - textwidth=15.5cm
-      fontsize: 11pt
-      fontfamily: montserrat
-      monofont: montserrat
-      monofontoptions:
-        - Scale=0.92
       lof: true
       lof-title: "liste des figures"
       lot: true
@@ -49,7 +43,6 @@ contributes:
       format-resources:
         - logo.png
         - cc-by.png
-        - references.bib
         
     html:
       title-block-banner: "#0c3762"
@@ -74,7 +67,6 @@ contributes:
       format-resources:
         - logo.png
         - cc-by.png
-        - references.bib
     
 
 
