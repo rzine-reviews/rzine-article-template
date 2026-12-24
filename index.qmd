@@ -107,7 +107,7 @@ quarto render index.qmd --to rzine-pdf
 Retrouvez le processus de soumission sur [cette page](https://rzine.fr/documentation/soumission/).
 
 
-# Annexes de l'article
+# Matériel supplémentaire
 
 ## Données
 
@@ -122,6 +122,15 @@ L’intégralité des données utilisées doivent obligatoirement être :
 
 **Toutes les données utilisées dans l’article devront être stockées dans le répertoire data.**
 
+## Annexes
+
+Une partie « Annexe » peut être utilisée pour présenter le pré-traitement de données. 
+
+## Note de bas de page
+
+N'hésitez pas à utiliser la fonctionnalité *footnotes*[^2].
+
+[^2]: [https://quarto.org/docs/authoring/markdown-basics.html#footnotes](https://quarto.org/docs/authoring/markdown-basics.html#footnotes)
 
 
 ## Références bibliographiques
@@ -140,16 +149,8 @@ La liste de références bibliographiques citées sera automatiquement ajoutée 
 :::
 
 
+
 # Annexes {.unnumbered}
-
-
-## Note de bas de page
-
-N'hésitez pas à utiliser la fonctionnalité *footnotes*[^2].
-
-[^2]: [https://quarto.org/docs/authoring/markdown-basics.html#footnotes](https://quarto.org/docs/authoring/markdown-basics.html#footnotes)
-
-
 
 ##### Informations de session {.unnumbered}
 
