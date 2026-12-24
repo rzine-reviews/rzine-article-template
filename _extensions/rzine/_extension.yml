@@ -10,7 +10,7 @@ contributes:
       anchor-sections: true
       toc-title: Table des matières
       code-copy: true
-      code-block-background: true
+      code-block-bg: "#F1F3F5"
       bibliography: references.bib  
       csl: universite-de-montreal-apa.csl
       license: "CC BY-SA"
@@ -49,6 +49,7 @@ contributes:
       format-resources:
         - logo.png
         - cc-by.png
+        - references.bib
         
     html:
       title-block-banner: "#0c3762"
@@ -70,7 +71,10 @@ contributes:
         fig-prefix: Figure
         tbl-prefix: Table
       html-math-method: katex
-    
+      format-resources:
+        - logo.png
+        - cc-by.png
+        - references.bib
     
 
 

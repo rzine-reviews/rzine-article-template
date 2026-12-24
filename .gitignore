@@ -36,7 +36,7 @@ vignettes/*.pdf
 .git
 
 # Fichier log
-.before-body.log
+*.log
 
 
 /.quarto/
