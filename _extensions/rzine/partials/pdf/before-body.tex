@@ -46,6 +46,68 @@ $endif$
 \vspace*{\dimexpr\rzineband-2.2cm\relax}
 
 \definecolor{rzine-heading}{HTML}{4178BC}
+
+
+\definecolor{rzine-link}{HTML}{4178BC}
+
+\hypersetup{
+  colorlinks=true,
+  linkcolor=rzine-link,
+  urlcolor=rzine-link,
+  citecolor=rzine-link,
+  filecolor=rzine-link
+}
+
+\makeatletter
+
+% Niveau 1 : section (#)
+\renewcommand{\section}{%
+  \@startsection{section}{1}{\z@}%
+  {-1.8ex \@plus -.4ex \@minus -.2ex}%
+  {.8ex \@plus .2ex}%
+  {\normalfont\sffamily\bfseries
+   \color{rzine-heading}\fontsize{16}{19}\selectfont}%
+}
+
+% Niveau 2 : subsection (##)
+\renewcommand{\subsection}{%
+  \@startsection{subsection}{2}{\z@}%
+  {-1.5ex \@plus -.4ex \@minus -.2ex}%
+  {.6ex \@plus .2ex}%
+  {\normalfont\sffamily\bfseries
+   \color{rzine-heading}\fontsize{14}{17}\selectfont}%
+}
+
+% Niveau 3 : subsubsection (###)
+\renewcommand{\subsubsection}{%
+  \@startsection{subsubsection}{3}{\z@}%
+  {-1.2ex \@plus -.3ex \@minus -.2ex}%
+  {.5ex \@plus .2ex}%
+  {\normalfont\sffamily\bfseries
+   \color{rzine-heading}\fontsize{12.5}{15}\selectfont}%
+}
+
+% Niveau 4 : paragraph (####)
+\renewcommand{\paragraph}{%
+  \@startsection{paragraph}{4}{\z@}%
+  {-1.0ex \@plus -.3ex \@minus -.2ex}%
+  {.4ex \@plus .2ex}%
+  {\normalfont\sffamily\bfseries
+   \color{rzine-heading}\fontsize{11.5}{14}\selectfont}%
+}
+
+% Niveau 5 : subparagraph (#####)
+\renewcommand{\subparagraph}{%
+  \@startsection{subparagraph}{5}{\parindent}%
+  {-.8ex \@plus -.2ex \@minus -.2ex}%
+  {.3ex \@plus .2ex}%
+  {\normalfont\sffamily\bfseries
+   \color{rzine-heading}\fontsize{10.5}{13}\selectfont}%
+}
+
+\makeatother
+
+
 \providecommand{\metahead}[1]{{\fontsize{9}{13}\selectfont\color{black!65}\MakeUppercase{#1}\par}}
 \providecommand{\metacol}[1]{\begin{minipage}[t]{.48\textwidth}\raggedright #1\end{minipage}}
 

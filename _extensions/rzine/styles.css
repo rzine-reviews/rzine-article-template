@@ -105,8 +105,6 @@ main.content li {
 }
 
 
-/* Titres dans le corps du document uniquement */
-
 #quarto-document-content h1 {
   font-size: 1.6rem;
 }
@@ -125,4 +123,26 @@ main.content li {
 
 #quarto-document-content h5 {
   font-size: 1rem;
+}
+
+
+
+/* Couleur de fond pour sorties textuelles */
+
+.cell-output-stdout,
+.cell-output-stderr,
+.cell-output-asis {
+  background-color: #f9fafb;
+  padding: 0.6rem 0.8rem;
+  border-radius: 4px;
+  margin-bottom: 0.8rem;
+}
+
+/* Ne pas colorer les sorties tableaux ou figures */
+.cell-output-stdout:has(table),
+.cell-output-stdout:has(img),
+.cell-output-stderr:has(table),
+.cell-output-stderr:has(img) {
+  background-color: transparent;
+  padding: 0;
 }
