@@ -97,12 +97,20 @@ Vous pouvez également utiliser les lignes de commande suivantes :
 
 
 ```bash
-quarto render document.qmd --to html
-quarto render document.qmd --to pdf
+quarto render index.qmd --to rzine-html
+quarto render index.qmd --to rzine-pdf
 ```
 
 
 # Soumettre un article
+
+## Soumettre un article
+
+### Soumettre un article
+
+#### Soumettre un article
+
+##### Soumettre un article
 
 Retrouvez le processus de soumission sur [cette page](https://rzine.fr/documentation/soumission/).
 

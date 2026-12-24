@@ -7,6 +7,7 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .quarto-title-banner .title {
+  margin-top:5px;
   font-weight: 700;
 }
 
@@ -15,9 +16,6 @@ h1, h2, h3, h4, h5, h6,
   margin-top:30px;
 }
 
-.quarto-title-banner .title{
-   margin-top:5px;
-}
 
 .quarto-title-banner .subtitle{
    font-size:120%;
@@ -104,4 +102,27 @@ main.content li {
 
 #title-block-header .subtitle {
   font-size: 1.05rem;
+}
+
+
+/* Titres dans le corps du document uniquement */
+
+#quarto-document-content h1 {
+  font-size: 1.6rem;
+}
+
+#quarto-document-content h2 {
+  font-size: 1.35rem;
+}
+
+#quarto-document-content h3 {
+  font-size: 1.20rem;
+}
+
+#quarto-document-content h4 {
+  font-size: 1.1rem;
+}
+
+#quarto-document-content h5 {
+  font-size: 1rem;
 }
