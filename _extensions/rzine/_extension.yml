@@ -16,9 +16,6 @@ contributes:
       css: styles.css
       date-format: long
       highlight-style: github
-      shortcodes:
-        # You can include here Lua filters defining shortcodes from your extension
-        - shortcodes.lua
       citation:
         type: article-journal
         container-title: Rzine
