@@ -5,6 +5,7 @@ quarto-required: ">=1.5.0"
 contributes:
   formats:
     common:
+      code-tools: true
       toc: true
       number-sections: true
       anchor-sections: true
@@ -44,6 +45,7 @@ contributes:
         - cc-by.png
         
     html:
+      code-tools: true
       title-block-banner: "#0c3762"
       title-block-banner-color: "#C4D6EE"
       tbl-cap-location: margin
