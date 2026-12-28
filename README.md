@@ -4,6 +4,12 @@
 
 ![](figures/screenshot.png)
 
+## Prérequis
+
+- [Quarto](https://quarto.org/docs/get-started/) 1.5 ou plus récent
+- R, avec les packages `knitr` et `rmarkdown`
+- Pour le PDF : une distribution LaTeX (par exemple `quarto install tinytex`).
+
 ## I. Utiliser le template
 
 ### a. Créer un nouveau document
@@ -17,11 +23,11 @@ Ou vous pouvez tout simplement utiliser la ligne de commande suivante :
 quarto use template rzine-reviews/rzine-article-template/
 ```
 
-Répondez positivement aux différentes questions et indiquez le nom du répertoire a créer sur votre machine.
+Répondez positivement aux différentes questions et indiquez le nom du répertoire à créer sur votre machine.
 
 ![](figures/template.png)
 
-Cela créé un répertoire contenant un fichier `index.qmd` (code source de l'article) et les fichiers (et répertoires) associés.
+Cela crée un répertoire contenant un fichier `index.qmd` (code source de l'article) et les fichiers (et répertoires) associés.
 
 
 
@@ -33,11 +39,19 @@ Depuis le répertoire contenant le fichier .qmd ciblé :
 quarto add rzine-reviews/rzine-article-template/
 ```
 
+Puis déclarez les formats dans l'en-tête (YAML) du fichier `.qmd` :
+
+```yaml
+format:
+  rzine-html: default
+  rzine-pdf: default
+```
+
 ## II. Compiler le document
 
 ```bash
 quarto render index.qmd --to rzine-html
 quarto render index.qmd --to rzine-pdf
-```
+
 
 

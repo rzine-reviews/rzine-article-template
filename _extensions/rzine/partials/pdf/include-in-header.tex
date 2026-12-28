@@ -18,3 +18,15 @@
 % Point médian
 \catcode`\·=\active
 \protected\def·{\textperiodcentered}
+
+% Blocs de code : 9 pt au lieu de 10 pt (\small)
+% et retour à la ligne automatique
+\usepackage{fvextra}
+\usepackage{etoolbox}
+\AtBeginDocument{%
+  \ifdefined\Highlighting
+    \RecustomVerbatimEnvironment{Highlighting}{Verbatim}{commandchars=\\\{\},fontsize=\small,breaklines}%
+  \fi
+}
+% Sorties texte (résultats de R)
+\AtBeginEnvironment{verbatim}{\small}

@@ -5,25 +5,30 @@ project:
 
 
 title: Revue Rzine
-subtitle: "Articles méthodologiques mis en application avec R"
-date: 01/01/1970
+subtitle: "Articles de méthodes mises en application avec R"
+date: today
 date-modified: last-modified
 
 author:
   - name: "Auteur·rice 1"
     url: "https://rzine.fr"
     affiliations:
-      - name: "Etablissement 1"
+      - name: "Unité - Employeur 1"
         url: "https://xxxxx.fr"
     orcid: 0000-0000-0000-0000
   - name: "Auteur·rice 2"
     url: "https://rzine.fr"
     affiliations:
-      - name: "Etablissement 2"
+      - name: "Unité - Employeur 2"
         url: "https://xxxxx.fr"
     orcid: 0000-0000-0000-0000
     
-keywords: [Rzine, template, Quarto, method, R, reproductibility]
+keywords:
+  - Rzine
+  - méthodologie
+  - R
+  - Quarto
+  - reproductibilité
 abstract: |
      Modèle de mise en page Quarto pour la revue Rzine, qui permet de publier sur des méthodes de SHS, mises en application avec R. Plus d'informations sur [https://rzine.fr](https://rzine.fr).
 

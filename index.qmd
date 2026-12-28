@@ -1,7 +1,13 @@
+---
+format:
+  rzine-html: default
+  rzine-pdf: default
+---
+
 
 # Normes éditoriales
 
-Les normes éditoriales des articles méthodologiques Rzines sont consultables [ici](https://rzine.fr/documentation/normes/).
+Les normes éditoriales des articles méthodologiques Rzine sont consultables [ici](https://rzine.fr/documentation/normes/).
 
 
 # Rédiger un article
@@ -24,7 +30,7 @@ Cela crée un répertoire sur votre machine contenant un fichier Quarto `index.q
 
 ## Métadonnées
 
-Il n'y a pas d'en-tête (YAML) dans le fichier source de l'article (`index.qmd`). Les métadonnées générales de l'article sont à compléter dans le fichier `_quarto.yml` situé à la racine du répertoire. Renseignez-y le titre, sous-titre, auteur, affiliations, résumé, mots-clefs... 
+Il n'y a pas d'en-tête (YAML) dans le fichier source de l'article (`index.qmd`). Les métadonnées générales de l'article sont à compléter dans le fichier `_quarto.yml` situé à la racine du répertoire. Renseignez-y le titre, sous-titre, auteur, affiliations, résumé, mots-clés... 
 
 
 ## Documentation
@@ -36,21 +42,28 @@ Pour vous guider dans la rédaction d'un article Rzine : [Rédiger un article](h
 
 ### Inclure une image
 
-```{r, echo=T}
+```{r}
+#| label: fig-logo
 #| fig-align: center
-#| fig-cap: "Image 1 : logo Rzine"
+#| fig-cap: "Logo de Rzine"
 #| fig-cap-location: top
-#| out.width: 300px
+#| out-width: 300px
+
 
 knitr::include_graphics("figures/logo.png") # lien vers le fichier image
 ```
 
+Comme le montre la figure @fig-logo...
+
 ### Insérer un tableau
 
-```{r, echo=T}
-#| tbl-align: center
-#| tbl-cap: Tableau 1
+
+```{r}
+#| label: tbl-exemple
+#| echo: true
+#| tbl-cap: "Exemple de tableau"
 #| tbl-cap-location: top
+
 knitr::kable(head(iris))
 ```
 
@@ -60,34 +73,40 @@ knitr::kable(head(iris))
 Quelques exemples : 
 
 
-```{r}
-# Exécute le code du chunk
-#| eval: true
+````markdown
+```{{r}}
+#| label: fig-exemple                # identifiant (préfixe fig- pour figure)
+#| eval: true                        # exécute le code
+#| echo: true                        # affiche le code
+#| warning: true                     # affiche les warnings
+#| fig-cap: "Un exemple de figure"   # titre de la figure
+#| fig-align: center                 # left, center ou right
+#| fig-height: 3                     # hauteur de la figure (pouces)
+#| fig-width: 7                      # largeur de la figure (pouces)
+#| out-width: 300px                  # largeur à l'affichage
 
-# Affiche le code
-#| echo: true
-
-# Affiche les warnings
-#| warning: true
-
-# Identifiant du chunk
-#| label: fig-1
-
-# Titre de l'image
-#| fig-cap: Un exemple d'image
-
-# Alignement de l'image dans la page
-#| fig-align: left, right, center
-
-# Dimension verticale d'une figure
-#| fig-height: 3
-
-# Dimension horizontale d'une figure
-#| fig-width: 7
-
-# Dimension horizontale d'une image
-#| out.width: 300px
+plot(iris$Sepal.Length, iris$Petal.Length)
 ```
+````
+
+```{r}
+#| label: fig-exemple                # identifiant (préfixe fig- pour figure)
+#| eval: true                        # exécute le code
+#| echo: false                       # affiche le code
+#| warning: true                     # affiche les warnings
+#| fig-cap: "Un exemple de figure"   # titre de la figure
+#| fig-align: center                 # left, center ou right
+#| fig-height: 4                     # hauteur de la figure (pouces)
+#| fig-width: 9                      # largeur de la figure (pouces)
+
+plot(iris$Sepal.Length, iris$Petal.Length)
+```
+
+Les figures et tableaux peuvent ensuite être cités dans le texte à l'aide de leur identifiant, par exemple : `markdown @fig-exemple`
+
+
+
+
 
 # Compiler l'article 
 
@@ -111,12 +130,12 @@ Retrouvez le processus de soumission sur [cette page](https://rzine.fr/documenta
 
 ## Données
 
-Tout·e lecteur·ice doit être en mesure de reproduire la démonstration de l’article sans contrainte de réutilisation. 
-L’intégralité des données utilisées doivent obligatoirement être :
+Tout·e lecteur·rice doit être en mesure de reproduire la démonstration de l’article sans contrainte de réutilisation. 
+L’intégralité des données utilisées doit obligatoirement être :
 
 * Correctement présentées dans l’article
 * Libres d’utilisation et de diffusion
-* Mises à disposition des lecteur·rice·s, même si ces données sont déjà en libre accès
+* Mises à disposition des lecteur·rices, même si ces données sont déjà en libre accès
 * Décrites par des métadonnées (`readme.txt`)
 * Respectueuses du règlement général sur la protection des données
 
