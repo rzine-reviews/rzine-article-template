@@ -53,7 +53,6 @@ Pour vous guider dans la rédaction d'un article Rzine : [Rédiger un article](h
 knitr::include_graphics("figures/logo.png") # lien vers le fichier image
 ```
 
-Comme le montre la figure @fig-logo...
 
 ### Insérer un tableau
 
@@ -102,7 +101,7 @@ plot(iris$Sepal.Length, iris$Petal.Length)
 plot(iris$Sepal.Length, iris$Petal.Length)
 ```
 
-Les figures et tableaux peuvent ensuite être cités dans le texte à l'aide de leur identifiant, par exemple : `markdown @fig-exemple`
+Les figures et tableaux peuvent ensuite être cités dans le texte à l'aide de leur identifiant, par exemple : ` @fig-exemple`
 
 
 
@@ -139,7 +138,24 @@ L’intégralité des données utilisées doit obligatoirement être :
 * Décrites par des métadonnées (`readme.txt`)
 * Respectueuses du règlement général sur la protection des données
 
-**Toutes les données utilisées dans l’article devront être stockées dans le répertoire data.**
+**Toutes les données utilisées dans l’article devront être stockées dans le répertoire data. Un lien de téléchargement doit être indiqué dans l'article  de la manière suivante :**
+
+
+::: {.content-visible when-format="html"}
+<center>
+[![](figures/download.png){width=10%}](data.zip)</span> <br/> [Télécharger les données](data.zip)
+</center>
+:::
+
+::: {.content-visible when-format="pdf"}
+```{=latex}
+\begin{center}
+\href{data.zip}{\includegraphics[width=0.1\textwidth]{figures/download.png}}\\
+\href{data.zip}{\text{Télécharger les données}}
+\end{center}
+```
+:::
+
 
 ## Annexes
 
